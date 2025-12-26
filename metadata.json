@@ -1,0 +1,7 @@
+{
+  "name": "Eternal Spark - A Gift of Voice",
+  "description": "A romantic, voice-interactive application designed for long-distance love, powered by Gemini 2.5 Flash Native Audio for real-time companionship.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
